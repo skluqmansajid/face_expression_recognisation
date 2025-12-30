@@ -1,0 +1,8 @@
+opencv-python
+numpy
+matplotlib
+fer
+# Optional (ultra-light heuristic alternative):
+# mediapipe  # pip install mediapipe
+# Optional: add tensorflow-cpu if you want a CPU-optimized TensorFlow build
+# tensorflow-cpu>=2.11.0
